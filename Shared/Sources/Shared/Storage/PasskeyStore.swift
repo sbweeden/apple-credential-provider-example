@@ -20,13 +20,14 @@ public final class PasskeyStore {
 
     /// App Group identifier for sharing data between app and extension.
     /// Must match the App Group configured in entitlements.
-    public static let appGroupId = "group.dashlane.PasskeyProviderDemo"
+    //public static let appGroupId = "group.dashlane.PasskeyProviderDemo"
+    public static let appGroupId = "group.com.syncme.passkey-manager"
 
     /// UserDefaults key for storing passkey metadata
     private static let passkeyMetadataKey = "storedPasskeys"
 
     /// Keychain service identifier
-    private static let keychainService = "com.dashlane.PasskeyProviderDemo.passkeys"
+    private static let keychainService = "com.syncme.PasskeyProviderDemo.passkeys"
 
     // MARK: - Properties
 

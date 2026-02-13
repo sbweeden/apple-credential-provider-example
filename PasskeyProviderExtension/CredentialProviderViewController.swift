@@ -158,12 +158,12 @@ class CredentialProviderViewController: ASCredentialProviderViewController {
         }
 
         // Try to complete assertion without UI
-        do {
-            try completeAssertion(request: request, identity: identity)
-        } catch {
+        //do {
+        //    try completeAssertion(request: request, identity: identity)
+        //} catch {
             // Need user interaction to unlock or select credential
             cancelWithError(.userInteractionRequired)
-        }
+        //}
     }
 
     /// Called when UI is needed to provide a passkey assertion.
